@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theekshana | ICT &amp; Networking Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">MR.dev</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="tag">BICT Undergraduate • Networking Track</p>
+      <h1>Hello, I'm Theekshana</h1>
+      <p class="subtitle">
+        Building clean web experiences while exploring computer networks, system administration, and modern development tools.
+      </p>
+      <a href="#contact" class="btn">Get in Touch</a>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I am an ICT undergraduate focusing on networking fundamentals, Linux environments, and practical software/web development.
+      </p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Core Focus Areas</h2>
+      <ul class="skills-list">
+        <li>Computer Networks &amp; Protocols</li>
+        <li>Linux &amp; Command Line</li>
+        <li>HTML, CSS &amp; Git/GitHub</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects-section">
+      <div class="section-heading">
+        <p class="section-kicker">Selected work</p>
+        <h2>Projects</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">LN</div>
+          <p class="project-type">Linux &amp; Networking</p>
+          <h3>Home Lab Network Practice</h3>
+          <p>
+            A hands-on lab for practicing Linux administration, network configuration,
+            IP addressing, and basic service troubleshooting.
+          </p>
+          <div class="project-tags" aria-label="Project technologies">
+            <span>Linux</span>
+            <span>TCP/IP</span>
+            <span>SSH</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-icon" aria-hidden="true">WEB</div>
+          <p class="project-type">Web Development</p>
+          <h3>Responsive Portfolio Website</h3>
+          <p>
+            A clean, responsive personal portfolio built with semantic HTML and CSS,
+            with an accessible layout and consistent dark theme.
+          </p>
+          <div class="project-tags" aria-label="Project technologies">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Git</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p class="contact-intro">Have a project or networking question? Send me a message.</p>
+
+      <form class="contact-form" action="https://formspree.io/f/mdezlrpy" method="POST">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+        </div>
+
+        <div class="form-group form-group-full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="How can I help?" required></textarea>
+        </div>
+
+        <button type="submit" class="btn contact-submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 my-first-project • Built in VS Code</p>
+  </footer>
+</body>
+</html>
