@@ -15,6 +15,22 @@ body {
   line-height: 1.6;
 }
 
+#theme-toggle {
+  margin: 12px 8% 0;
+  padding: 8px 14px;
+  cursor: pointer;
+  border: 1px solid #334155;
+  border-radius: 6px;
+  background-color: #1e293b;
+  color: #f8fafc;
+  font-size: 0.9rem;
+  font-family: inherit;
+}
+
+#theme-toggle:hover {
+  border-color: #38bdf8;
+}
+
 .navbar {
   display: flex;
   justify-content: space-between;
@@ -280,6 +296,66 @@ main {
   border: 0;
   cursor: pointer;
   font-family: inherit;
+}
+
+/* Light Mode Theme */
+body.light-mode {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+body.light-mode .navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #cbd5e1;
+}
+
+body.light-mode .navbar nav a {
+  color: #334155;
+}
+
+body.light-mode .navbar nav a:hover {
+  color: #0284c7;
+}
+
+body.light-mode .hero {
+  background: linear-gradient(135deg, #ffffff, #e2e8f0);
+  border-color: #cbd5e1;
+}
+
+body.light-mode .hero h1,
+body.light-mode .card h2,
+body.light-mode .section-heading h2,
+body.light-mode .project-card h3,
+body.light-mode .form-group label {
+  color: #0f172a;
+}
+
+body.light-mode .subtitle,
+body.light-mode .card p,
+body.light-mode .skills-list,
+body.light-mode .project-card > p:not(.project-type),
+body.light-mode .footer {
+  color: #475569;
+}
+
+body.light-mode .card,
+body.light-mode .project-card {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+}
+
+body.light-mode .form-group input,
+body.light-mode .form-group textarea,
+body.light-mode .project-tags span {
+  background-color: #f8fafc;
+  color: #0f172a;
+  border-color: #cbd5e1;
+}
+
+body.light-mode #theme-toggle {
+  background-color: #0f172a;
+  color: #f8fafc;
+  border-color: #0f172a;
 }
 
 @media (max-width: 700px) {
